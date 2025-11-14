@@ -15,3 +15,6 @@ Este repositório contém uma coleção de projetos realizados como parte do apr
 
 ## Como Visualizar
 Para visualizar cada projeto, navegue até o diretório correspondente e abra o arquivo `index.html` em um navegador.
+
+## Aviso!
+Devido a mudanças no curso, não é possível que eu atualize este repositório. Então, a partir de agora, ele não será mais atualizado.
